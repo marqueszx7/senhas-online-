@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Senhas 🔐</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <h1>🔐 Gerador de Senhas</h1>
+      <button id="modoBtn" onclick="alternarModo()">🌙</button>
+    </div>
+
+    <div class="box-senha">
+      <input type="text" id="senha" readonly placeholder="Clique em gerar...">
+      <button id="copiar" onclick="copiarSenha()">📋</button>
+    </div>
+
+    <div class="opcoes">
+      <label>Tamanho: <input type="number" id="tamanho" value="12" min="4" max="32"></label>
+      <label><input type="checkbox" id="maiusculas" checked> Maiúsculas</label>
+      <label><input type="checkbox" id="minusculas" checked> Minúsculas</label>
+      <label><input type="checkbox" id="numeros" checked> Números</label>
+      <label><input type="checkbox" id="simbolos"> Símbolos</label>
+    </div>
+
+    <button id="gerar" onclick="gerarSenha()">✨ Gerar Senha</button>
+
+    <div id="historico">
+      <h3>📜 Histórico</h3>
+      <ul id="listaHistorico"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
